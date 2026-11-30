@@ -1,0 +1,482 @@
+product_id,name,category,brand,price
+P00001,Dress,Clothing,BrandB,369.55
+P00002,Train Set,Toys,BrandA,297.29
+P00003,Laptop,Electronics,BrandA,113.23
+P00004,Bicycle,Sports,BrandA,282.82
+P00005,Train Set,Toys,BrandD,114.12
+P00006,Backpack,Sports,BrandA,380.61
+P00007,Skirt,Clothing,BrandC,142.55
+P00008,Sweater,Clothing,BrandA,50.91
+P00009,Tablet,Electronics,BrandC,303.84
+P00010,Monitor,Electronics,BrandE,66.79
+P00011,Chair,Home,BrandE,150.12
+P00012,Play-Doh,Toys,BrandC,290.79
+P00013,Action Figure,Toys,BrandA,332.33
+P00014,Textbook,Books,BrandB,433.91
+P00015,Coffee Maker,Home,BrandD,319.66
+P00016,Cookbook,Books,BrandC,180.86
+P00017,Puzzle,Toys,BrandA,306.52
+P00018,Shirt,Clothing,BrandB,85.88
+P00019,Coffee Maker,Home,BrandE,113.71
+P00020,Novel,Books,BrandB,411.79
+P00021,Dictionary,Books,BrandC,37.76
+P00022,Tennis Racket,Sports,BrandB,329.44
+P00023,Cushion,Home,BrandB,136.12
+P00024,Shirt,Clothing,BrandE,135.06
+P00025,Football,Sports,BrandE,202.7
+P00026,Jacket,Clothing,BrandE,249.29
+P00027,Smartphone,Electronics,BrandB,315.59
+P00028,Stuffed Animal,Toys,BrandE,36.45
+P00029,Shelf,Home,BrandD,266.91
+P00030,Dumbbell,Sports,BrandA,342.45
+P00031,Backpack,Sports,BrandC,60.22
+P00032,Rug,Home,BrandD,6.61
+P00033,Puzzle,Toys,BrandE,382.17
+P00034,Yoga Mat,Sports,BrandC,421.63
+P00035,Bicycle,Sports,BrandB,80.66
+P00036,Shirt,Clothing,BrandE,459.65
+P00037,Tennis Racket,Sports,BrandD,14.64
+P00038,Biography,Books,BrandB,33.67
+P00039,Yoga Mat,Sports,BrandA,367.29
+P00040,Keyboard,Electronics,BrandB,68.55
+P00041,Curtain,Home,BrandB,136.2
+P00042,Football,Sports,BrandB,464.81
+P00043,Doll,Toys,BrandC,202.5
+P00044,Toy Car,Toys,BrandD,450.31
+P00045,Chair,Home,BrandB,116.23
+P00046,Novel,Books,BrandE,279.19
+P00047,Water Bottle,Sports,BrandA,40.14
+P00048,Building Blocks,Toys,BrandB,38.36
+P00049,Tablet,Electronics,BrandA,259.51
+P00050,Science Book,Books,BrandB,271.92
+P00051,Play-Doh,Toys,BrandE,238.97
+P00052,Table,Home,BrandB,51.69
+P00053,Stuffed Animal,Toys,BrandC,214.67
+P00054,Lamp,Home,BrandA,35.0
+P00055,Toy Car,Toys,BrandA,128.08
+P00056,Shirt,Clothing,BrandD,74.39
+P00057,Hoodie,Clothing,BrandD,128.65
+P00058,Monitor,Electronics,BrandE,53.46
+P00059,Train Set,Toys,BrandA,484.65
+P00060,Jacket,Clothing,BrandD,245.39
+P00061,Skirt,Clothing,BrandA,86.5
+P00062,Speaker,Electronics,BrandC,463.63
+P00063,Coffee Maker,Home,BrandD,349.81
+P00064,Train Set,Toys,BrandD,81.62
+P00065,Thriller,Books,BrandA,291.69
+P00066,Dumbbell,Sports,BrandC,33.3
+P00067,Helmet,Sports,BrandE,460.1
+P00068,Running Shoes,Sports,BrandA,480.59
+P00069,Headphones,Electronics,BrandA,299.54
+P00070,Doll,Toys,BrandD,64.34
+P00071,Water Bottle,Sports,BrandE,299.29
+P00072,Yoga Mat,Sports,BrandD,330.4
+P00073,Gloves,Sports,BrandC,467.68
+P00074,Sweater,Clothing,BrandB,136.48
+P00075,Hoodie,Clothing,BrandD,161.51
+P00076,Laptop,Electronics,BrandD,312.47
+P00077,Yoga Mat,Sports,BrandA,271.13
+P00078,Backpack,Sports,BrandB,466.96
+P00079,Smartwatch,Electronics,BrandC,146.07
+P00080,Curtain,Home,BrandC,307.78
+P00081,Train Set,Toys,BrandA,335.59
+P00082,Backpack,Sports,BrandA,469.77
+P00083,Hoodie,Clothing,BrandA,445.41
+P00084,Train Set,Toys,BrandB,139.81
+P00085,Water Bottle,Sports,BrandC,105.78
+P00086,Puzzle,Toys,BrandE,246.82
+P00087,Smartphone,Electronics,BrandD,415.53
+P00088,Laptop,Electronics,BrandC,386.7
+P00089,Puzzle,Toys,BrandB,371.91
+P00090,Football,Sports,BrandE,9.79
+P00091,Headphones,Electronics,BrandE,22.83
+P00092,Poetry Collection,Books,BrandE,78.31
+P00093,T-Shirt,Clothing,BrandC,185.5
+P00094,Tablet,Electronics,BrandB,342.62
+P00095,Action Figure,Toys,BrandC,391.16
+P00096,Shelf,Home,BrandB,463.25
+P00097,Jacket,Clothing,BrandB,441.3
+P00098,Headphones,Electronics,BrandC,392.28
+P00099,Blender,Home,BrandC,83.8
+P00100,Action Figure,Toys,BrandD,436.72
+P00101,Blender,Home,BrandB,409.21
+P00102,Sofa,Home,BrandC,411.17
+P00103,Dress,Clothing,BrandA,331.72
+P00104,Sofa,Home,BrandC,432.85
+P00105,Guide,Books,BrandE,202.84
+P00106,Tennis Racket,Sports,BrandA,62.09
+P00107,Cookbook,Books,BrandE,481.45
+P00108,Novel,Books,BrandA,300.3
+P00109,Guide,Books,BrandD,305.07
+P00110,Yoga Mat,Sports,BrandD,450.25
+P00111,Hoodie,Clothing,BrandA,355.85
+P00112,Keyboard,Electronics,BrandE,344.99
+P00113,Doll,Toys,BrandC,218.49
+P00114,Toy Car,Toys,BrandE,160.39
+P00115,Camera,Electronics,BrandE,158.1
+P00116,Sofa,Home,BrandD,350.12
+P00117,Running Shoes,Sports,BrandB,213.12
+P00118,Rug,Home,BrandE,286.71
+P00119,Curtain,Home,BrandA,155.42
+P00120,Skirt,Clothing,BrandE,305.3
+P00121,Science Book,Books,BrandD,223.87
+P00122,Shirt,Clothing,BrandD,397.9
+P00123,Board Game,Toys,BrandA,145.47
+P00124,Play-Doh,Toys,BrandC,51.23
+P00125,Hoodie,Clothing,BrandB,404.25
+P00126,T-Shirt,Clothing,BrandA,126.2
+P00127,Shelf,Home,BrandA,230.43
+P00128,Play-Doh,Toys,BrandB,360.58
+P00129,Cushion,Home,BrandD,125.77
+P00130,Building Blocks,Toys,BrandA,390.32
+P00131,Jacket,Clothing,BrandE,234.95
+P00132,Water Bottle,Sports,BrandA,230.95
+P00133,Curtain,Home,BrandE,299.75
+P00134,Shelf,Home,BrandE,216.24
+P00135,Helmet,Sports,BrandB,373.11
+P00136,Cushion,Home,BrandC,377.13
+P00137,Puzzle,Toys,BrandE,244.88
+P00138,Hoodie,Clothing,BrandD,43.35
+P00139,Thriller,Books,BrandC,171.24
+P00140,Yoga Mat,Sports,BrandB,79.66
+P00141,Rug,Home,BrandB,36.79
+P00142,Sofa,Home,BrandE,235.63
+P00143,Smartwatch,Electronics,BrandD,197.79
+P00144,Dumbbell,Sports,BrandE,193.29
+P00145,Tablet,Electronics,BrandC,377.97
+P00146,Curtain,Home,BrandE,400.93
+P00147,Shorts,Clothing,BrandB,140.1
+P00148,Lamp,Home,BrandD,171.38
+P00149,Stuffed Animal,Toys,BrandB,421.05
+P00150,Blazer,Clothing,BrandE,18.35
+P00151,Shelf,Home,BrandE,333.18
+P00152,Speaker,Electronics,BrandB,434.09
+P00153,T-Shirt,Clothing,BrandC,192.66
+P00154,Shorts,Clothing,BrandC,172.06
+P00155,Coffee Maker,Home,BrandD,129.87
+P00156,Monitor,Electronics,BrandA,375.77
+P00157,Tablet,Electronics,BrandB,326.82
+P00158,Building Blocks,Toys,BrandA,475.06
+P00159,T-Shirt,Clothing,BrandE,80.43
+P00160,Shorts,Clothing,BrandA,284.16
+P00161,Shorts,Clothing,BrandC,384.61
+P00162,Blazer,Clothing,BrandE,482.05
+P00163,Action Figure,Toys,BrandB,482.54
+P00164,Mouse,Electronics,BrandA,464.8
+P00165,Football,Sports,BrandD,471.03
+P00166,Jeans,Clothing,BrandE,346.85
+P00167,Doll,Toys,BrandA,350.11
+P00168,Poetry Collection,Books,BrandA,399.13
+P00169,Dumbbell,Sports,BrandC,268.71
+P00170,Toy Car,Toys,BrandA,255.45
+P00171,Novel,Books,BrandD,412.05
+P00172,Speaker,Electronics,BrandC,319.61
+P00173,Rug,Home,BrandD,92.19
+P00174,Backpack,Sports,BrandE,405.06
+P00175,Helmet,Sports,BrandD,220.61
+P00176,Play-Doh,Toys,BrandC,164.54
+P00177,Jeans,Clothing,BrandC,441.41
+P00178,Shorts,Clothing,BrandE,307.11
+P00179,Sofa,Home,BrandA,249.68
+P00180,Cookbook,Books,BrandD,110.0
+P00181,Guide,Books,BrandC,440.76
+P00182,Puzzle,Toys,BrandE,10.02
+P00183,Jeans,Clothing,BrandB,361.44
+P00184,Curtain,Home,BrandB,346.85
+P00185,LEGO Set,Toys,BrandD,397.5
+P00186,Camera,Electronics,BrandB,205.18
+P00187,Hoodie,Clothing,BrandE,187.67
+P00188,Gloves,Sports,BrandC,215.62
+P00189,Train Set,Toys,BrandC,179.15
+P00190,Coffee Maker,Home,BrandC,129.44
+P00191,Smartwatch,Electronics,BrandC,64.18
+P00192,Running Shoes,Sports,BrandB,112.11
+P00193,Coffee Maker,Home,BrandE,488.42
+P00194,Bicycle,Sports,BrandC,490.35
+P00195,Hoodie,Clothing,BrandB,183.64
+P00196,Novel,Books,BrandE,67.66
+P00197,Laptop,Electronics,BrandE,149.61
+P00198,Shorts,Clothing,BrandA,437.0
+P00199,Backpack,Sports,BrandD,241.96
+P00200,Cookbook,Books,BrandA,129.98
+P00201,Chair,Home,BrandA,203.35
+P00202,Mouse,Electronics,BrandA,80.1
+P00203,Backpack,Sports,BrandA,496.99
+P00204,Keyboard,Electronics,BrandD,305.13
+P00205,Water Bottle,Sports,BrandE,193.29
+P00206,Coffee Maker,Home,BrandE,495.07
+P00207,Poetry Collection,Books,BrandE,34.81
+P00208,Action Figure,Toys,BrandB,314.63
+P00209,Textbook,Books,BrandB,123.73
+P00210,Yoga Mat,Sports,BrandB,6.32
+P00211,Shelf,Home,BrandD,149.17
+P00212,Hoodie,Clothing,BrandC,352.98
+P00213,Chair,Home,BrandB,462.34
+P00214,Play-Doh,Toys,BrandB,215.44
+P00215,Water Bottle,Sports,BrandB,454.66
+P00216,Jeans,Clothing,BrandA,87.13
+P00217,Poetry Collection,Books,BrandE,460.99
+P00218,Chair,Home,BrandD,345.9
+P00219,Stuffed Animal,Toys,BrandC,252.73
+P00220,Cushion,Home,BrandA,301.03
+P00221,Sofa,Home,BrandE,128.93
+P00222,Smartwatch,Electronics,BrandE,295.63
+P00223,Camera,Electronics,BrandE,24.91
+P00224,Shorts,Clothing,BrandE,327.5
+P00225,Cookbook,Books,BrandE,220.76
+P00226,Chair,Home,BrandD,177.24
+P00227,Guide,Books,BrandA,429.58
+P00228,Dictionary,Books,BrandD,147.67
+P00229,Curtain,Home,BrandA,230.14
+P00230,Biography,Books,BrandC,62.38
+P00231,Curtain,Home,BrandA,330.54
+P00232,Helmet,Sports,BrandD,31.83
+P00233,Tennis Racket,Sports,BrandE,379.44
+P00234,LEGO Set,Toys,BrandA,105.76
+P00235,Running Shoes,Sports,BrandC,221.87
+P00236,LEGO Set,Toys,BrandA,19.29
+P00237,Play-Doh,Toys,BrandB,356.34
+P00238,Comic,Books,BrandA,278.36
+P00239,Smartwatch,Electronics,BrandA,233.42
+P00240,Headphones,Electronics,BrandD,466.66
+P00241,Comic,Books,BrandC,210.67
+P00242,Cushion,Home,BrandB,231.11
+P00243,Skirt,Clothing,BrandB,461.32
+P00244,Running Shoes,Sports,BrandA,141.74
+P00245,Sofa,Home,BrandE,137.25
+P00246,Camera,Electronics,BrandC,419.55
+P00247,Helmet,Sports,BrandB,226.04
+P00248,Sofa,Home,BrandC,278.2
+P00249,Football,Sports,BrandD,466.76
+P00250,Dress,Clothing,BrandE,194.57
+P00251,Lamp,Home,BrandC,373.63
+P00252,Stuffed Animal,Toys,BrandD,494.26
+P00253,Board Game,Toys,BrandD,482.59
+P00254,Shirt,Clothing,BrandE,169.34
+P00255,Monitor,Electronics,BrandA,265.35
+P00256,Lamp,Home,BrandB,207.94
+P00257,Board Game,Toys,BrandA,237.4
+P00258,Guide,Books,BrandE,347.89
+P00259,Action Figure,Toys,BrandC,426.91
+P00260,Football,Sports,BrandC,315.27
+P00261,Curtain,Home,BrandA,310.64
+P00262,Hoodie,Clothing,BrandB,374.65
+P00263,Chair,Home,BrandA,224.62
+P00264,Puzzle,Toys,BrandA,27.77
+P00265,Camera,Electronics,BrandC,190.55
+P00266,Dress,Clothing,BrandE,208.97
+P00267,Board Game,Toys,BrandB,91.66
+P00268,Football,Sports,BrandE,343.15
+P00269,Shelf,Home,BrandB,119.93
+P00270,Puzzle,Toys,BrandD,131.39
+P00271,Monitor,Electronics,BrandC,340.42
+P00272,Jeans,Clothing,BrandD,472.89
+P00273,Backpack,Sports,BrandD,346.71
+P00274,Coffee Maker,Home,BrandB,499.69
+P00275,Chair,Home,BrandB,193.78
+P00276,Poetry Collection,Books,BrandC,496.38
+P00277,Novel,Books,BrandD,140.87
+P00278,Dumbbell,Sports,BrandE,373.86
+P00279,Thriller,Books,BrandE,401.96
+P00280,Dress,Clothing,BrandE,129.06
+P00281,Board Game,Toys,BrandA,452.18
+P00282,Building Blocks,Toys,BrandC,395.36
+P00283,Mouse,Electronics,BrandC,367.52
+P00284,Camera,Electronics,BrandC,375.0
+P00285,Dress,Clothing,BrandB,394.32
+P00286,Comic,Books,BrandE,457.18
+P00287,Hoodie,Clothing,BrandD,483.86
+P00288,Guide,Books,BrandA,236.82
+P00289,Headphones,Electronics,BrandB,430.77
+P00290,Stuffed Animal,Toys,BrandE,186.06
+P00291,Lamp,Home,BrandC,270.6
+P00292,Sofa,Home,BrandC,294.36
+P00293,Toy Car,Toys,BrandA,339.04
+P00294,Lamp,Home,BrandE,442.7
+P00295,Tennis Racket,Sports,BrandE,114.58
+P00296,Monitor,Electronics,BrandC,326.37
+P00297,Headphones,Electronics,BrandA,473.4
+P00298,Science Book,Books,BrandA,53.11
+P00299,Running Shoes,Sports,BrandD,229.55
+P00300,Train Set,Toys,BrandD,295.73
+P00301,Board Game,Toys,BrandD,329.19
+P00302,Shelf,Home,BrandD,469.83
+P00303,Novel,Books,BrandC,112.55
+P00304,Blender,Home,BrandC,54.18
+P00305,Toy Car,Toys,BrandE,451.34
+P00306,Toy Car,Toys,BrandA,202.08
+P00307,Jeans,Clothing,BrandD,50.38
+P00308,Blazer,Clothing,BrandA,30.04
+P00309,Thriller,Books,BrandB,394.55
+P00310,Jeans,Clothing,BrandE,107.54
+P00311,Dress,Clothing,BrandC,388.31
+P00312,Dumbbell,Sports,BrandC,429.91
+P00313,Jacket,Clothing,BrandE,129.07
+P00314,Jeans,Clothing,BrandA,70.24
+P00315,Thriller,Books,BrandE,165.27
+P00316,Hoodie,Clothing,BrandA,67.75
+P00317,Curtain,Home,BrandA,374.1
+P00318,Cushion,Home,BrandC,259.05
+P00319,Monitor,Electronics,BrandE,114.67
+P00320,Dumbbell,Sports,BrandE,154.31
+P00321,Building Blocks,Toys,BrandA,499.3
+P00322,Table,Home,BrandA,247.68
+P00323,Chair,Home,BrandA,164.45
+P00324,Jeans,Clothing,BrandB,141.13
+P00325,Play-Doh,Toys,BrandE,357.52
+P00326,Shelf,Home,BrandE,150.97
+P00327,Bicycle,Sports,BrandD,54.09
+P00328,Action Figure,Toys,BrandE,361.82
+P00329,Skirt,Clothing,BrandD,444.61
+P00330,Sofa,Home,BrandD,202.37
+P00331,Action Figure,Toys,BrandC,216.25
+P00332,Puzzle,Toys,BrandC,477.03
+P00333,LEGO Set,Toys,BrandA,50.16
+P00334,Smartphone,Electronics,BrandD,52.8
+P00335,Toy Car,Toys,BrandB,280.4
+P00336,Gloves,Sports,BrandE,168.17
+P00337,Speaker,Electronics,BrandC,437.44
+P00338,Lamp,Home,BrandC,302.2
+P00339,Textbook,Books,BrandE,256.17
+P00340,Shorts,Clothing,BrandB,424.4
+P00341,Comic,Books,BrandC,61.87
+P00342,Poetry Collection,Books,BrandB,404.57
+P00343,Bicycle,Sports,BrandE,339.11
+P00344,Dumbbell,Sports,BrandE,464.9
+P00345,Puzzle,Toys,BrandA,94.31
+P00346,Puzzle,Toys,BrandC,178.76
+P00347,Jacket,Clothing,BrandE,330.39
+P00348,Headphones,Electronics,BrandA,50.42
+P00349,Water Bottle,Sports,BrandD,212.82
+P00350,Cookbook,Books,BrandC,159.26
+P00351,Poetry Collection,Books,BrandE,47.05
+P00352,Headphones,Electronics,BrandB,378.45
+P00353,Smartphone,Electronics,BrandC,224.34
+P00354,Cushion,Home,BrandE,223.81
+P00355,Thriller,Books,BrandE,61.34
+P00356,Chair,Home,BrandC,340.72
+P00357,Helmet,Sports,BrandE,335.23
+P00358,Smartwatch,Electronics,BrandD,492.3
+P00359,Laptop,Electronics,BrandB,154.2
+P00360,Jacket,Clothing,BrandC,148.28
+P00361,Laptop,Electronics,BrandD,374.77
+P00362,Jacket,Clothing,BrandD,268.63
+P00363,Shirt,Clothing,BrandE,417.51
+P00364,Textbook,Books,BrandD,431.57
+P00365,Speaker,Electronics,BrandA,232.58
+P00366,Tablet,Electronics,BrandE,217.5
+P00367,Table,Home,BrandC,62.01
+P00368,Tablet,Electronics,BrandB,401.65
+P00369,Helmet,Sports,BrandC,48.62
+P00370,Smartwatch,Electronics,BrandD,296.49
+P00371,Yoga Mat,Sports,BrandD,435.91
+P00372,Toy Car,Toys,BrandB,169.87
+P00373,Jeans,Clothing,BrandE,318.45
+P00374,Gloves,Sports,BrandB,453.43
+P00375,Guide,Books,BrandB,121.95
+P00376,Hoodie,Clothing,BrandB,90.88
+P00377,Jeans,Clothing,BrandB,475.89
+P00378,LEGO Set,Toys,BrandD,378.45
+P00379,Helmet,Sports,BrandE,323.28
+P00380,Tennis Racket,Sports,BrandC,79.72
+P00381,Monitor,Electronics,BrandD,317.54
+P00382,Poetry Collection,Books,BrandA,179.21
+P00383,Camera,Electronics,BrandD,228.7
+P00384,Tablet,Electronics,BrandC,42.98
+P00385,Mouse,Electronics,BrandE,256.0
+P00386,Shelf,Home,BrandE,477.34
+P00387,Building Blocks,Toys,BrandD,454.98
+P00388,Water Bottle,Sports,BrandC,304.48
+P00389,Running Shoes,Sports,BrandA,228.01
+P00390,Textbook,Books,BrandE,324.83
+P00391,Smartwatch,Electronics,BrandD,495.54
+P00392,Gloves,Sports,BrandE,83.58
+P00393,Biography,Books,BrandD,207.34
+P00394,Poetry Collection,Books,BrandA,395.67
+P00395,Toy Car,Toys,BrandA,168.2
+P00396,Football,Sports,BrandC,129.74
+P00397,Play-Doh,Toys,BrandB,170.01
+P00398,Running Shoes,Sports,BrandC,158.56
+P00399,Stuffed Animal,Toys,BrandB,299.55
+P00400,Camera,Electronics,BrandE,191.46
+P00401,Cookbook,Books,BrandE,51.26
+P00402,Stuffed Animal,Toys,BrandE,184.1
+P00403,Biography,Books,BrandB,475.83
+P00404,Science Book,Books,BrandB,117.14
+P00405,Jacket,Clothing,BrandA,151.42
+P00406,Keyboard,Electronics,BrandE,418.38
+P00407,Dumbbell,Sports,BrandC,438.81
+P00408,Running Shoes,Sports,BrandE,191.48
+P00409,Jacket,Clothing,BrandE,405.48
+P00410,Shorts,Clothing,BrandA,208.38
+P00411,Doll,Toys,BrandD,307.24
+P00412,LEGO Set,Toys,BrandB,269.34
+P00413,Science Book,Books,BrandB,187.08
+P00414,Helmet,Sports,BrandD,385.87
+P00415,Curtain,Home,BrandE,212.24
+P00416,Dress,Clothing,BrandE,73.51
+P00417,Novel,Books,BrandD,437.69
+P00418,Yoga Mat,Sports,BrandE,426.33
+P00419,Textbook,Books,BrandB,140.03
+P00420,Running Shoes,Sports,BrandD,50.4
+P00421,Shorts,Clothing,BrandC,465.58
+P00422,Lamp,Home,BrandD,253.49
+P00423,Skirt,Clothing,BrandA,190.58
+P00424,Tablet,Electronics,BrandA,420.39
+P00425,Toy Car,Toys,BrandB,73.11
+P00426,Science Book,Books,BrandB,380.63
+P00427,Cushion,Home,BrandE,7.6
+P00428,Laptop,Electronics,BrandC,111.75
+P00429,Shirt,Clothing,BrandE,266.25
+P00430,Camera,Electronics,BrandB,154.07
+P00431,Smartwatch,Electronics,BrandD,321.28
+P00432,Helmet,Sports,BrandA,59.87
+P00433,Shelf,Home,BrandE,13.14
+P00434,Bicycle,Sports,BrandB,360.68
+P00435,Dictionary,Books,BrandA,309.33
+P00436,Blazer,Clothing,BrandD,97.72
+P00437,Action Figure,Toys,BrandE,487.45
+P00438,Keyboard,Electronics,BrandE,256.13
+P00439,Gloves,Sports,BrandA,198.27
+P00440,Lamp,Home,BrandD,490.61
+P00441,Novel,Books,BrandC,395.32
+P00442,Thriller,Books,BrandA,386.89
+P00443,Toy Car,Toys,BrandB,26.95
+P00444,Tennis Racket,Sports,BrandB,416.04
+P00445,LEGO Set,Toys,BrandD,317.71
+P00446,Jeans,Clothing,BrandD,23.31
+P00447,T-Shirt,Clothing,BrandB,443.47
+P00448,Biography,Books,BrandE,202.12
+P00449,Helmet,Sports,BrandC,23.13
+P00450,Doll,Toys,BrandC,181.7
+P00451,Tablet,Electronics,BrandC,66.62
+P00452,Dictionary,Books,BrandD,372.94
+P00453,Sofa,Home,BrandB,250.62
+P00454,Sofa,Home,BrandE,137.03
+P00455,Speaker,Electronics,BrandA,218.15
+P00456,Shirt,Clothing,BrandC,164.0
+P00457,Tablet,Electronics,BrandC,156.72
+P00458,Football,Sports,BrandB,346.43
+P00459,Science Book,Books,BrandA,364.77
+P00460,Poetry Collection,Books,BrandD,140.9
+P00461,Smartphone,Electronics,BrandD,184.84
+P00462,Board Game,Toys,BrandA,75.68
+P00463,Helmet,Sports,BrandA,67.48
+P00464,Sweater,Clothing,BrandC,194.51
+P00465,Dumbbell,Sports,BrandE,80.95
+P00466,Sofa,Home,BrandC,224.75
+P00467,Mouse,Electronics,BrandB,267.08
+P00468,Sofa,Home,BrandC,128.56
+P00469,Laptop,Electronics,BrandB,252.03
+P00470,Curtain,Home,BrandA,134.58
+P00471,Science Book,Books,BrandB,498.2
+P00472,Science Book,Books,BrandB,65.71
+P00473,Monitor,Electronics,BrandB,449.85
+P00474,Chair,Home,BrandC,335.58
+P00475,Action Figure,Toys,BrandE,273.37
+P00476,Cookbook,Books,BrandB,397.88
+P00477,Water Bottle,Sports,BrandA,492.64
+P00478,Dress,Clothing,BrandD,18.01
+P00479,Bicycle,Sports,BrandC,236.37
+P00480,Running Shoes,Sports,BrandE,442.7
+P00481,Camera,Electronics,BrandD,499.8
